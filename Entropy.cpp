@@ -64,6 +64,7 @@ class Grid
 
     void DrawGrid(SDL_Renderer* renderer)
     {
+        //Se que hay una forma mas optima pero bueno, lo importante es que funciona 
         tiles.clear();
         for(int j = 0; j < 10;j++)
         {
