@@ -233,9 +233,9 @@ public:
 };
 int main()
 {
-    Window window = Window("Tetris", WIDTH, HEIGHT);
+    Window window = Window("Entropy", WIDTH, HEIGHT);
     if (!window.IsValid()) return 1;
-    TTF_Font* font = TTF_OpenFont("C:/Windows/Fonts/arial.ttf", 24);
+    TTF_Font* font = TTF_OpenFont("C:/Windows/Fonts/arial.ttf", 24); //se puede cambiar a cualquier direccion de fuente que tengas 
     if (!font)
     {
         SDL_Log("Fuente: %s", SDL_GetError());
